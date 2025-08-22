@@ -1,0 +1,6 @@
+<!-- public/images/gallery-2.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#1a202c"/>
+<path d="M0 300L200 0L400 300H0Z" fill="#00bcd4" fill-opacity="0.3"/>
+<path d="M100 300L200 150L300 300H100Z" fill="#00bcd4"/>
+</svg>

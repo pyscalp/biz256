@@ -1,0 +1,6 @@
+<!-- public/favicon.svg -->
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="64" height="64" rx="12" fill="#1a202c"/>
+<path d="M20 18H32V24H26V46H20V18Z" fill="#00bcd4"/>
+<path d="M36 18H48C52.4183 18 56 21.5817 56 26C56 30.4183 52.4183 34 48 34H42V46H36V18ZM42 24V28H48C49.1046 28 50 27.1046 50 26C50 24.8954 49.1046 24 48 24H42Z" fill="#f7fafc"/>
+</svg>
